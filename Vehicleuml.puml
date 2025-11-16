@@ -1,0 +1,21 @@
+@startuml
+
+abstract class Vehicle {
+    + start()
+    + stop()
+    + accelerate()
+}
+
+class Car
+class Motorcycle
+class Bicycle
+
+Vehicle <|-- Car
+Vehicle <|-- Motorcycle
+Vehicle <|-- Bicycle
+
+@enduml
+
+}
+
+@enduml
